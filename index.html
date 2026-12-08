@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML Model Selection & Evaluation Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>ML Model Selection &amp; Evaluation Simulator</h1>
+    <p>Choose a model, justify it, then diagnose its training result.</p>
+  </div>
+  <div id="score" aria-live="polite"></div>
+</header>
+<nav>
+  <button id="tabPlay" class="on">Simulator</button>
+  <button id="tabRef">Reference</button>
+  <button id="reset" class="ghost">Reset score</button>
+</nav>
+<main>
+  <section id="play">
+    <div class="card pick">
+      <label>Domain <select id="domain"></select></label>
+      <label>Case <select id="caseSel"></select></label>
+      <button id="prev">‹ Previous</button>
+      <button id="nextCase">Next ›</button>
+      <button id="random">Random case</button>
+    </div>
+    <div class="card" id="pipeline"></div>
+    <div class="card" id="caseCard"></div>
+    <div class="card" id="stage1"></div>
+    <div class="card" id="stage2" hidden></div>
+  </section>
+  <section id="ref" hidden></section>
+</main>
+<script src="cases.js"></script>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
